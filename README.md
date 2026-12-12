@@ -1,11 +1,18 @@
 # Portable Releases
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 Public release-asset repository for portable Windows builds that are consumed by the
 companion [scoop-bucket](https://github.com/iceblyte/scoop-bucket).
 
 Source code may live in private repositories. Only redistributable build artifacts,
 checksums and — where required by the license — corresponding source archives are
 published here.
+
+## Repositories
+
+- Release assets (this repository): https://github.com/iceblyte/portable-releases
+- Scoop bucket: https://github.com/iceblyte/scoop-bucket
 
 ## Why this repository exists
 
