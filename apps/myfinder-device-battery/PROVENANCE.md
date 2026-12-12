@@ -1,0 +1,31 @@
+# Provenance: MyFinder Device Battery 1.4.3 (offline Scoop build)
+
+- Application: MyFinder Device Battery
+- Upstream project URL: https://github.com/wushuai0802/myfinder-device-battery
+- Upstream commit: a554e2a (fork base after upstream v1.4.3 triage fixes)
+- Fork repository: https://github.com/iceblyte/myfinder-device-battery
+- Fork commit: 4d19d91
+- Upstream license: AGPL-3.0-only
+- Local modifications:
+  - Removed automatic update checks, device-pack network checks and feedback relay.
+  - Feedback now opens the GitHub issue page instead of posting to a relay.
+  - Added Scoop-aware update guidance (`scoop update myfinder-device-battery`).
+  - Updated README with portable and Scoop installation instructions.
+- Build environment:
+  - Windows 10/11 x64
+  - .NET Framework 4.x `csc.exe` (x64)
+  - Embedded CPython 3.14.8 and hidapi 0.15.0, locked by SHA-256
+- Build commands:
+  - `powershell -File scripts/Build.ps1` (main binary)
+  - `powershell -File scripts/Build-Backend.ps1 -OutputDirectory engine/runtime`
+  - `powershell -File scripts/Package.ps1 -SkipBuild -BuildDirectory outputs -OutputDirectory release-publish`
+- Portable zip asset: `myfinder-device-battery-v1.4.3-windows-x64.zip`
+- SHA-256 of portable zip: `023dca2ee7f62da6f8111fbb1081dc6e4a21c4d8e61ade4eb882f82380535741`
+- Corresponding source asset: `myfinder-device-battery-v1.4.3-source.zip`
+- SHA-256 of source archive: see `SHA256SUMS.txt`
+- Known limitations:
+  - No in-app network update; use Scoop or replace the whole folder manually.
+  - Windows SmartScreen may warn because the executable is not commercially code-signed.
+- Verification performed:
+  - Local build, package smoke test, and py/engine test suites passed before packaging.
+  - App started and exited cleanly on Windows 10/11 x64.
