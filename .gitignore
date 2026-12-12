@@ -1,0 +1,22 @@
+# Archives belong in GitHub Releases, not in git history
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tar.xz
+*.tgz
+
+# Local build and test output
+dist/
+tmp/
+out/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

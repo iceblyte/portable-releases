@@ -1,0 +1,30 @@
+{
+  "version": "<version>",
+  "description": "<one-line description>",
+  "homepage": "https://github.com/iceblyte/portable-releases",
+  "license": "<SPDX license id>",
+  "notes": [
+    "<optional installation or autostart notes>"
+  ],
+  "url": "https://github.com/iceblyte/portable-releases/releases/download/<app>-v<version>/<app>-v<version>-windows-x64.zip",
+  "hash": "<sha256 of the zip>",
+  "extract_dir": "<app>-v<version>-windows-x64",
+  "shortcuts": [
+    [
+      "<relative path to exe inside extract_dir>",
+      "<shortcut display name>"
+    ]
+  ],
+  "checkver": {
+    "url": "https://github.com/iceblyte/portable-releases/releases.atom",
+    "regex": "<app>-v([\\d.]+)"
+  },
+  "autoupdate": {
+    "url": "https://github.com/iceblyte/portable-releases/releases/download/<app>-v$version/<app>-v$version-windows-x64.zip",
+    "hash": {
+      "url": "https://github.com/iceblyte/portable-releases/releases/download/<app>-v$version/SHA256SUMS.txt",
+      "regex": "([a-fA-F0-9]{64})\\s+$basename"
+    },
+    "extract_dir": "<app>-v$version-windows-x64"
+  }
+}

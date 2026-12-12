@@ -1,0 +1,48 @@
+name: verify-release
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Validate tag format
+        shell: bash
+        run: |
+          tag="${{ github.event.release.tag_name }}"
+          if [[ ! "$tag" =~ ^[a-z0-9][a-z0-9.-]*-v[0-9]+\.[0-9]+\.[0-9]+([-.][0-9A-Za-z.-]+)?$ ]]; then
+            echo "::error::Release tag must follow <app>-v<version>: $tag"
+            exit 1
+          fi
+
+      - name: Download release assets
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download "${{ github.event.release.tag_name }}" \
+            --repo "${{ github.repository }}" --dir dist
+
+      - name: Require portable zip and checksums
+        shell: bash
+        run: |
+          cd dist
+          if ! compgen -G "*-windows-x64.zip" > /dev/null; then
+            echo "::error::No portable zip asset was attached."
+            exit 1
+          fi
+          if [ ! -f SHA256SUMS.txt ]; then
+            echo "::error::SHA256SUMS.txt is missing."
+            exit 1
+          fi
+
+      - name: Verify checksums
+        shell: bash
+        run: |
+          cd dist
+          sha256sum -c SHA256SUMS.txt
