@@ -8,8 +8,9 @@
   - Replaced the HKCU Run autostart entry with a Start Menu Startup shortcut (`IShellLinkW`).
   - Added GitHub Releases update checking, SHA-256 verification and an update helper script.
   - Added Scoop-aware update behavior (`scoop update autosignbjmf`).
-  - Built the portable archive without a bundled `data/` directory so user data stays in
-    `%USERPROFILE%\AutoSignBJMF\` across Scoop updates.
+  - Built the portable archive without a bundled `data/` directory; the Scoop manifest
+    declares `persist: data`, so user data lives under the Scoop persist directory and
+    survives updates.
 - Build environment:
   - Windows 10/11 x64
   - Rust stable `x86_64-pc-windows-msvc`
