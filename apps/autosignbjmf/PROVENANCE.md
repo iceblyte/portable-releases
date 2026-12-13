@@ -1,8 +1,8 @@
-# Provenance: AutoSignBJMF 1.3.0 (portable Scoop build)
+# Provenance: AutoSignBJMF 1.3.1 (portable Scoop build)
 
 - Application: 班级魔方自动签到 (AutoSignBJMF)
 - Upstream project URL: https://github.com/iceblyte/AutoSignBJMF
-- Upstream tag / commit: `v1.3.0`
+- Upstream tag / commit: `v1.3.1`
 - Upstream license: MIT
 - Local modifications:
   - Replaced the HKCU Run autostart entry with a Start Menu Startup shortcut (`IShellLinkW`).
@@ -17,8 +17,9 @@
   - Static CRT (`-C target-feature=+crt-static`), release profile with LTO
 - Build command:
   - `powershell -File build/build-rust.ps1 -Release`
-- Portable zip asset: `autosignbjmf-v1.3.0-windows-x64.zip`
-- SHA-256 of portable zip: `f08dc9a4c71b553fd3271923a25bce41a9ee01d27c98617d420cd85de027b817`
+- Portable zip asset: `autosignbjmf-v1.3.1-windows-x64.zip`
+- SHA-256 of portable zip: `0cde802ba94b6adf85c8a34de152a0d3e9125608261fc1cb158a55a3749977d9`
+- Release highlight: settings-window dialogs no longer panic (`component window state is missing`).
 - Corresponding source: not required by the MIT license; source is public at the upstream URL.
 - Known limitations:
   - Windows SmartScreen may warn because the executable is not code-signed.
