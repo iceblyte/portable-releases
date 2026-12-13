@@ -17,7 +17,7 @@
 - Build command:
   - `powershell -File build/build-rust.ps1 -Release`
 - Portable zip asset: `autosignbjmf-v1.3.0-windows-x64.zip`
-- SHA-256 of portable zip: `e862f4b8379b64311ea2bb2decb2efcde688b19ee8669999a3d95a9e3f16535e`
+- SHA-256 of portable zip: `f08dc9a4c71b553fd3271923a25bce41a9ee01d27c98617d420cd85de027b817`
 - Corresponding source: not required by the MIT license; source is public at the upstream URL.
 - Known limitations:
   - Windows SmartScreen may warn because the executable is not code-signed.
