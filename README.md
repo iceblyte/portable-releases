@@ -14,6 +14,13 @@ published here.
 - Release assets (this repository): https://github.com/iceblyte/portable-releases
 - Scoop bucket: https://github.com/iceblyte/scoop-bucket
 
+## Available applications
+
+| Application | Tag pattern | Manifest |
+| --- | --- | --- |
+| 班级魔方自动签到 (AutoSignBJMF) | `autosignbjmf-v<version>` | `autosignbjmf` |
+| MyFinder Device Battery | `myfinder-device-battery-v<version>` | `myfinder-device-battery` |
+
 ## Why this repository exists
 
 - Some upstream projects do not publish ready-to-use release binaries.

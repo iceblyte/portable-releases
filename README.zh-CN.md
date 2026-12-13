@@ -11,6 +11,13 @@
 - 发布资产（本仓库）：https://github.com/iceblyte/portable-releases
 - Scoop bucket：https://github.com/iceblyte/scoop-bucket
 
+## 可用应用
+
+| 应用 | Tag 格式 | 清单 |
+| --- | --- | --- |
+| 班级魔方自动签到 (AutoSignBJMF) | `autosignbjmf-v<version>` | `autosignbjmf` |
+| MyFinder Device Battery | `myfinder-device-battery-v<version>` | `myfinder-device-battery` |
+
 ## 为什么需要这个仓库
 
 - 有些上游项目不提供可直接使用的发布二进制。
