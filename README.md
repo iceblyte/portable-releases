@@ -20,6 +20,7 @@ published here.
 | --- | --- | --- |
 | 班级魔方自动签到 (AutoSignBJMF) | `autosignbjmf-v<version>` | `autosignbjmf` |
 | MyFinder Device Battery | `myfinder-device-battery-v<version>` | `myfinder-device-battery` |
+| OpenIDEA | `openidea-v<version>` | `openidea` |
 
 ## Why this repository exists
 
