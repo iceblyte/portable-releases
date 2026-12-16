@@ -21,4 +21,4 @@
 - Portable zip asset: `openidea-v0.1.60-windows-x64.zip`
 - SHA-256 of portable zip: `987e81914a2321fb39616ffb1b159139517805ab05e7468f1a0957dd72bae53a` (also in `SHA256SUMS.txt`)
 - Known limitations: Windows x64 only; the `openidea` command-line installer is disabled in portable mode.
-- Verification performed: release build completed locally with `pnpm tauri build --no-bundle`; portable zip layout and checksum validated; portable app launched from an extracted zip with `data` kept beside `openidea.exe` (settings, caches, WebView2 profile and logs) and no files added to `%APPDATA%` or `%LOCALAPPDATA%`; unit tests for install-method detection, archive unpacking and update metadata passed.
+- Verification performed: release build completed locally with `pnpm tauri build --no-bundle`; portable zip layout and checksum validated; portable app launched from an extracted zip with `data` kept beside `openidea.exe` (settings, caches, WebView2 profile and logs) and no files added to `%APPDATA%` or `%LOCALAPPDATA%`; unit tests for install-method detection and portable archive unpacking/checksum handling passed.
