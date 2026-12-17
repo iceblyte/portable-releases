@@ -1,8 +1,8 @@
-# Provenance: AutoSignBJMF 1.3.2 (portable Scoop build)
+# Provenance: AutoSignBJMF 1.3.3 (portable Scoop build)
 
 - Application: 班级魔方自动签到 (AutoSignBJMF)
 - Upstream project URL: https://github.com/iceblyte/AutoSignBJMF
-- Upstream tag / commit: `v1.3.2`
+- Upstream tag / commit: `v1.3.3`
 - Upstream license: MIT
 - Local modifications:
   - Replaced the HKCU Run autostart entry with a Start Menu Startup shortcut (`IShellLinkW`).
@@ -17,10 +17,10 @@
   - Static CRT (`-C target-feature=+crt-static`), release profile with LTO
 - Build command:
   - `powershell -File build/build-rust.ps1 -Release`
-- Portable zip asset: `autosignbjmf-v1.3.2-windows-x64.zip`
-- SHA-256 of portable zip: `1d747550c42d4ce2e9915a32604cbbfb426d8c7e8bfa92793a3c4824348f910a`
-- Release highlight: Scoop installs always resolve `<scoop>\persist\<app>\data` and the
-  Startup shortcut targets the stable `current` junction instead of a versioned directory.
+- Portable zip asset: `autosignbjmf-v1.3.3-windows-x64.zip`
+- SHA-256 of portable zip: `53a104f6350c44206f2b32e206bd85a7f869082b9442017f1bb03855a4d0586e`
+- Release highlight: startup deletes the legacy `HKCU\...\Run\AutoSignBJMF` entry so an
+  outdated copy can no longer launch at login and write data to the user profile.
 - Corresponding source: not required by the MIT license; source is public at the upstream URL.
 - Known limitations:
   - Windows SmartScreen may warn because the executable is not code-signed.
