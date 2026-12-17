@@ -16,6 +16,7 @@
 | 应用 | Tag 格式 | 清单 |
 | --- | --- | --- |
 | Arke | `arke-v<version>` | `arke` |
+| Argus | `argus-v<version>` | `argus` |
 | 班级魔方自动签到 (AutoSignBJMF) | `autosignbjmf-v<version>` | `autosignbjmf` |
 | MyFinder Device Battery | `myfinder-device-battery-v<version>` | `myfinder-device-battery` |
 | OpenIDEA | `openidea-v<version>` | `openidea` |
