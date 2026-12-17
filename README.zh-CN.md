@@ -18,6 +18,8 @@
 | Arke | `arke-v<version>` | `arke` |
 | Argus | `argus-v<version>` | `argus` |
 | 班级魔方自动签到 (AutoSignBJMF) | `autosignbjmf-v<version>` | `autosignbjmf` |
+| BongoCat | `bongocat-v<version>` | `bongocat` |
+| BongoCat C | `bongocat-c-v<version>` | `bongocat-c` |
 | MyFinder Device Battery | `myfinder-device-battery-v<version>` | `myfinder-device-battery` |
 | OpenIDEA | `openidea-v<version>` | `openidea` |
 | NextTodo | `nexttodo-v<version>` | `nexttodo` |
