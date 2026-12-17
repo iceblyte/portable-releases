@@ -25,6 +25,7 @@
   - Added portable/Scoop update handling: portable copies read `iceblyte/portable-releases` Atom feed (`arke-v<version>`), verify `SHA256SUMS.txt` and swap `arke.exe` extracted from `arke-v<version>-windows-x64.zip`; Scoop installs continue to point to `scoop update arke`.
   - Pointed the fork's source and release links at `iceblyte/Arke`.
 - Build environment: Windows 11 x64 (10.0.26200), Rust 1.100.0 (`x86_64-pc-windows-msvc`, pinned by `rust-toolchain.toml`), Cargo 1.100.0, static CRT (`-C target-feature=+crt-static`), release profile with fat LTO
+- Version source: `Cargo.toml` `[workspace.package].version` (`0.13.2`), read by `deploy/package-windows-portable.ps1`
 - Build command: `powershell -NoProfile -ExecutionPolicy Bypass -File deploy/package-windows-portable.ps1` (with `CARGO_TARGET_DIR` set to a short path locally)
 - Portable zip asset: `arke-v0.13.2-windows-x64.zip`
 - SHA-256 of portable zip: `648987c3763b3694a7653d17b3dee4a1ed7bf52e71d49d21469a0235153cb5d9` (also in `SHA256SUMS.txt`)
