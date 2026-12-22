@@ -18,6 +18,7 @@
 | Arke | `arke-v<version>` | `arke` |
 | Argus | `argus-v<version>` | `argus` |
 | 班级魔方自动签到 (AutoSignBJMF) | `autosignbjmf-v<version>` | `autosignbjmf` |
+| BatteryHub | `batteryhub-v<version>` | `batteryhub` |
 | BongoCat | `bongocat-v<version>` | `bongocat` |
 | BongoCat C | `bongocat-c-v<version>` | `bongocat-c` |
 | MyFinder Device Battery | `myfinder-device-battery-v<version>` | `myfinder-device-battery` |
