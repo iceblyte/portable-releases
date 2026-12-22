@@ -4,7 +4,7 @@
 
 面向便携版 Windows 构建的公开发布资产仓库，供配套的 [scoop-bucket](https://github.com/iceblyte/scoop-bucket) 使用。
 
-源码可以放在私有仓库。本仓库只发布允许再分发的构建产物、校验和，以及在许可证要求时发布的对应源码归档。
+源码可以放在公开或私有仓库。本仓库只发布允许再分发的构建产物、校验和，以及在许可证要求时发布的对应源码归档。
 
 ## 仓库
 
@@ -55,6 +55,7 @@ myfinder-device-battery-v1.4.3
 | `<app>-v<version>-windows-x64.zip` | 是 | 便携应用目录 |
 | `SHA256SUMS.txt` | 是 | Scoop 和 CI 使用的 SHA-256 校验和 |
 | `<app>-v<version>-source.zip` 或 `.tar.gz` | 视许可证 | AGPL/GPL 构建的对应源码 |
+| `<third-party>-<version>.tar.gz` | 捆绑 GPL/AGPL 组件时 | 捆绑的第三方组件对应源码（例如 BatteryHub release 中的 `headsetcontrol-4.3.0.tar.gz`） |
 | `PROVENANCE.md` | 建议 | 上游 URL、commit、构建环境和修改说明 |
 
 zip 必须包含单一顶层目录；Scoop manifest 的 `extract_dir` 必须与之匹配。
@@ -70,7 +71,7 @@ zip 必须包含单一顶层目录；Scoop manifest 的 `extract_dir` 必须与�
 
 ## 发布流程
 
-1. 在私有源码仓库中构建便携 zip。
+1. 在源码仓库中构建便携 zip。
 2. 准备溯源说明（参见 `templates/PROVENANCE.md`）。
 3. 使用辅助脚本发布：
 
@@ -91,7 +92,7 @@ zip 必须包含单一顶层目录；Scoop manifest 的 `extract_dir` 必须与�
 
 只发布许可证允许再分发的软件。保留 zip 内的上游许可证和声明。
 
-对于 **AGPL-3.0** 软件（包括修改版），必须在同一个 release 中发布对应源码归档。只分发二进制而不提供等价源码访问是不合规的。
+对于 **AGPL-3.0** 和 **GPL-3.0** 软件（包括修改版），必须在同一个 release 中发布对应源码归档。只分发二进制而不提供等价源码访问是不合规的。如果构建中捆绑了第三方 GPL 组件（例如 BatteryHub 捆绑的 HeadsetControl），也要在同一 release 中附上该组件的对应源码归档。
 
 不要镜像专有厂商安装包、驱动或工具。不要移除版权声明或商标。
 

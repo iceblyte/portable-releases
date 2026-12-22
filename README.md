@@ -5,9 +5,9 @@
 Public release-asset repository for portable Windows builds that are consumed by the
 companion [scoop-bucket](https://github.com/iceblyte/scoop-bucket).
 
-Source code may live in private repositories. Only redistributable build artifacts,
-checksums and — where required by the license — corresponding source archives are
-published here.
+Source code may live in public or private repositories. Only redistributable build
+artifacts, checksums and — where required by the license — corresponding source archives
+are published here.
 
 ## Repositories
 
@@ -59,6 +59,7 @@ Each release should contain:
 | `<app>-v<version>-windows-x64.zip` | yes | Portable application folder |
 | `SHA256SUMS.txt` | yes | SHA-256 checksums consumed by Scoop and CI |
 | `<app>-v<version>-source.zip` or `.tar.gz` | license-dependent | Corresponding source for AGPL/GPL builds |
+| `<third-party>-<version>.tar.gz` | when bundled GPL/AGPL components exist | Corresponding source of a bundled third-party component (for example `headsetcontrol-4.3.0.tar.gz` in BatteryHub releases) |
 | `PROVENANCE.md` | recommended | Upstream URL, commit, build environment and modifications |
 
 The zip must contain a single top-level folder; the Scoop manifest's `extract_dir`
@@ -77,7 +78,7 @@ application-specific regex, for example:
 
 ## Publishing a release
 
-1. Build the portable zip in the private source repository.
+1. Build the portable zip in the source repository.
 2. Prepare a provenance note (see `templates/PROVENANCE.md`).
 3. Publish with the helper script:
 
@@ -101,9 +102,11 @@ zip and `SHA256SUMS.txt`.
 Only publish software when its license allows redistribution. Keep the upstream
 license and notices inside the zip.
 
-For **AGPL-3.0** software (including modified builds), publish the corresponding
-source archive in the same release. Distributing the binary without offering equivalent
-source access is not compliant.
+For **AGPL-3.0** and **GPL-3.0** software (including modified builds), publish the
+corresponding source archive in the same release. Distributing the binary without offering
+equivalent source access is not compliant. If the build bundles a third-party GPL component
+(for example HeadsetControl in BatteryHub), attach that component's corresponding source
+archive to the same release as well.
 
 Do not mirror proprietary vendor installers, drivers or utilities. Do not strip
 copyright notices or trademarks.
