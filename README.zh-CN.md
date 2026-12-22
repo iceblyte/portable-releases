@@ -22,6 +22,7 @@
 | BongoCat C | `bongocat-c-v<version>` | `bongocat-c` |
 | MyFinder Device Battery | `myfinder-device-battery-v<version>` | `myfinder-device-battery` |
 | OpenIDEA | `openidea-v<version>` | `openidea` |
+| Orca | `orca-v<version>` | `orca` |
 | NextTodo | `nexttodo-v<version>` | `nexttodo` |
 
 ## 为什么需要这个仓库
